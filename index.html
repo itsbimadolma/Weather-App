@@ -1,0 +1,46 @@
+<div class="footer">
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Weather App</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    </head>
+
+    <body>
+        <div class="app-container">
+            <div class="weather-box glass">
+                <div class="left-panel">
+                    <div class="weather-icon">
+                        <i id="weatherIcon" class="fas fa-cloud-sun-rain"></i>
+                    </div>
+                    <div class="temp" id="temperature">--°C</div>
+                    <div class="location" id="location">Loading...</div>
+                    <div class="description" id="description">---</div>
+                    <div class="details">
+                        <p id="humidity">Humidity: --%</p>
+                        <p id="wind">Wind: -- km/h</p>
+                        <p id="datetime">--</p>
+                    </div>
+                </div>
+                <div class="right-panel">
+                    <div class="search-box">
+                        <input type="text" id="cityInput" placeholder="Search city...">
+                        <button onclick="getWeather()">Search</button>
+                    </div>
+                    <div class="recent-search">
+                        <h4>Recent Searches</h4>
+                        <ul id="recentList"></ul>
+                    </div>
+                    <div class="footer">
+                        Developed by <a href="#">Bima Dolma Lamac</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+
+    </html>
